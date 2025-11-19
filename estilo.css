@@ -1,0 +1,108 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+h1, h2{
+    text-align: center;
+}
+
+form{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 550px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+label{
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button{
+    padding: 10px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #ffffff;
+}
+
+#result{
+    margin-top: 25px;
+    text-align: center;
+}
+
+#qrImg{
+    width: 250px;
+    height: 250px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+pre{
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    max-width: 700px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f4f4f4;
+    text-align: center; /* centra todo */
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 0 auto;     /* centra el formulario */
+    border-radius: 8px;
+    text-align: left;   /* pero el texto del form queda normal */
+}
+
+#qrcode {
+    margin: 20px auto;      /* centra el QR */
+    width: fit-content;     /* toma tamaño exacto del QR */
+}
+
+footer {
+    margin-top: auto;      /* Empuja el footer al fondo */
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    background-color: #eaeaea;
+    border-top: 2px solid #ccc;
+    width: 100%;
+}
+
